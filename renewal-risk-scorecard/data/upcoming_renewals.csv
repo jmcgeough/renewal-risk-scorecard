@@ -1,0 +1,251 @@
+account_id,account_name,industry,plan,csm_owner,arr,seats_purchased,seats_active,seat_utilization,usage_trend_90d,logins_per_user_30d,features_adopted,support_tickets_90d,sev1_tickets_90d,nps_score,exec_sponsor,champion_left,late_payment,tenure_months,days_to_renewal
+ACC-50000,Pacific Analytics,Financial Services,Starter,Brooke Tan,15900.0,22,21,0.955,0.434,28.2,9,1,0,8,False,False,False,47,88
+ACC-50001,Sierra Labs,Technology,Growth,Chris Okoye,53300.0,59,46,0.78,-0.106,8.5,4,5,0,6,False,False,False,23,85
+ACC-50002,Redwood Health,Financial Services,Starter,Chris Okoye,14200.0,21,10,0.476,-0.022,0.0,1,7,1,3,False,False,False,16,49
+ACC-50003,Cedar Insurance,Healthcare,Growth,Alex Rivera,77900.0,72,53,0.736,-0.04,23.2,7,4,0,7,True,False,False,7,114
+ACC-50004,Copperleaf Benefits,Manufacturing,Starter,Chris Okoye,18600.0,17,13,0.765,0.315,19.7,9,2,0,7,True,False,False,26,33
+ACC-50005,Granite Capital,Technology,Growth,Alex Rivera,43100.0,45,30,0.667,0.29,19.5,8,4,0,8,True,False,False,29,136
+ACC-50006,Silverline Therapeutics,Biotech,Growth,Brooke Tan,65200.0,98,51,0.52,-0.325,4.1,5,14,1,6,False,False,False,52,7
+ACC-50007,Bluefin Diagnostics,Biotech,Enterprise,Alex Rivera,274600.0,345,207,0.6,0.035,18.2,4,7,1,7,False,False,False,6,80
+ACC-50008,Northwind Systems,Manufacturing,Growth,Chris Okoye,69700.0,105,102,0.971,0.025,12.7,8,0,0,10,False,False,False,68,84
+ACC-50009,Ironwood Logistics,Technology,Starter,Chris Okoye,21200.0,20,16,0.8,0.037,4.0,2,7,0,9,False,False,False,54,117
+ACC-50010,Ironwood Diagnostics,Retail,Growth,Dana Whitfield,53300.0,49,49,1.0,0.183,13.9,7,1,0,7,False,True,False,29,60
+ACC-50011,Sierra Partners,Manufacturing,Starter,Chris Okoye,8400.0,12,8,0.667,-0.056,20.8,9,4,1,7,False,False,False,24,169
+ACC-50012,Copperleaf Health,Manufacturing,Growth,Dana Whitfield,39000.0,49,21,0.429,0.107,12.7,6,2,0,7,True,False,False,65,26
+ACC-50013,Northwind Foods,Manufacturing,Starter,Brooke Tan,23900.0,28,16,0.571,0.05,16.0,6,1,0,10,False,False,False,3,167
+ACC-50014,Redwood Logistics,Technology,Starter,Dana Whitfield,15100.0,14,10,0.714,0.347,20.2,8,0,0,10,False,False,False,23,69
+ACC-50015,Orchard Foods,Retail,Starter,Dana Whitfield,9600.0,15,5,0.333,-0.152,0.0,3,7,1,5,False,False,False,60,105
+ACC-50016,Redwood Capital,Insurance,Starter,Dana Whitfield,23700.0,25,16,0.64,-0.206,11.5,4,5,1,5,True,False,False,45,79
+ACC-50017,Harbor Foods,Technology,Starter,Alex Rivera,22900.0,22,5,0.227,-0.232,1.9,1,7,2,6,False,False,False,47,17
+ACC-50018,Meridian Partners,Technology,Growth,Dana Whitfield,66500.0,67,47,0.701,0.176,13.7,9,3,0,9,False,False,False,63,73
+ACC-50019,Bluefin Systems,Technology,Enterprise,Chris Okoye,173700.0,215,113,0.526,0.252,17.4,6,11,1,8,False,False,False,3,179
+ACC-50020,Sierra Capital,Biotech,Starter,Dana Whitfield,19000.0,29,17,0.586,-0.018,20.8,5,4,0,6,True,False,False,66,94
+ACC-50021,Brightpath Partners,Biotech,Growth,Alex Rivera,87900.0,123,69,0.561,0.168,13.1,3,7,0,7,True,False,False,12,33
+ACC-50022,Ironwood Health,Manufacturing,Starter,Chris Okoye,19700.0,25,15,0.6,0.149,17.1,4,3,1,6,True,True,False,13,36
+ACC-50023,Silverline Capital,Healthcare,Starter,Chris Okoye,15100.0,14,7,0.5,-0.016,4.1,2,7,1,4,False,False,False,25,168
+ACC-50024,Summit Group,Technology,Growth,Dana Whitfield,28700.0,29,24,0.828,0.237,12.0,7,2,0,10,True,True,False,50,119
+ACC-50025,Meridian Networks,Technology,Starter,Alex Rivera,11000.0,15,8,0.533,0.12,13.9,2,2,0,5,True,False,True,53,67
+ACC-50026,Lakeshore Benefits,Insurance,Starter,Chris Okoye,24200.0,33,30,0.909,0.181,25.0,8,2,0,9,False,False,False,70,104
+ACC-50027,Cedar Systems,Biotech,Starter,Dana Whitfield,8300.0,7,4,0.571,-0.063,12.6,2,10,1,5,False,False,False,48,25
+ACC-50028,Sierra Group,Healthcare,Growth,Dana Whitfield,83500.0,110,102,0.927,0.043,22.4,10,2,0,10,False,False,False,28,139
+ACC-50029,Cedar Diagnostics,Manufacturing,Growth,Dana Whitfield,77100.0,122,81,0.664,0.214,19.9,9,4,0,9,False,False,False,56,138
+ACC-50030,Pacific Logistics,Biotech,Growth,Alex Rivera,34200.0,40,27,0.675,-0.089,18.5,5,1,0,8,False,True,False,23,93
+ACC-50031,Cedar Group,Healthcare,Growth,Chris Okoye,38900.0,38,6,0.158,-0.255,0.0,1,7,4,3,True,False,False,38,5
+ACC-50032,Meridian Capital,Healthcare,Growth,Brooke Tan,70100.0,90,54,0.6,-0.066,9.3,5,8,1,9,False,False,False,8,57
+ACC-50033,Harbor Group,Biotech,Growth,Alex Rivera,38600.0,47,30,0.638,-0.02,17.7,5,4,2,10,True,False,False,19,43
+ACC-50034,Northwind Health,Technology,Growth,Dana Whitfield,88200.0,86,43,0.5,-0.137,8.9,6,6,0,6,False,False,False,54,96
+ACC-50035,Meridian Partners,Technology,Enterprise,Chris Okoye,148500.0,181,181,1.0,0.108,17.7,8,5,0,9,True,False,False,37,147
+ACC-50036,Northwind Therapeutics,Insurance,Starter,Chris Okoye,12500.0,17,12,0.706,-0.233,2.6,2,2,0,4,False,False,False,62,51
+ACC-50037,Granite Logistics,Technology,Growth,Dana Whitfield,72700.0,100,48,0.48,0.135,14.6,3,3,0,7,True,False,True,20,179
+ACC-50038,Summit Diagnostics,Technology,Starter,Dana Whitfield,19400.0,24,24,1.0,0.238,20.8,9,0,0,10,True,False,False,68,8
+ACC-50039,Brightpath Networks,Manufacturing,Starter,Dana Whitfield,12700.0,20,14,0.7,0.163,19.0,4,4,0,7,True,False,False,11,148
+ACC-50040,Copperleaf Networks,Biotech,Growth,Dana Whitfield,32500.0,34,15,0.441,0.079,9.1,2,7,0,6,False,False,False,13,174
+ACC-50041,Ironwood Insurance,Technology,Enterprise,Alex Rivera,160200.0,153,91,0.595,0.103,12.1,3,5,0,6,True,False,False,24,162
+ACC-50042,Lakeshore Insurance,Financial Services,Starter,Alex Rivera,16000.0,24,17,0.708,0.11,18.7,5,2,0,9,True,False,False,3,57
+ACC-50043,Pacific Labs,Technology,Enterprise,Brooke Tan,380300.0,361,184,0.51,-0.246,5.0,5,17,1,6,True,False,True,71,32
+ACC-50044,Lakeshore Labs,Insurance,Growth,Brooke Tan,63300.0,69,34,0.493,-0.163,9.1,5,5,0,5,False,False,False,63,92
+ACC-50045,Sierra Capital,Technology,Growth,Alex Rivera,79500.0,110,103,0.936,-0.089,14.4,3,4,0,9,True,False,False,13,35
+ACC-50046,Pacific Insurance,Technology,Growth,Dana Whitfield,85700.0,127,62,0.488,-0.158,10.0,4,2,0,6,False,False,True,65,171
+ACC-50047,Cedar Diagnostics,Biotech,Enterprise,Chris Okoye,372500.0,403,285,0.707,0.017,19.6,6,8,1,8,True,False,False,11,133
+ACC-50048,Meridian Group,Financial Services,Growth,Dana Whitfield,63300.0,72,44,0.611,-0.124,0.0,3,7,2,5,False,False,False,41,89
+ACC-50049,Pacific Therapeutics,Retail,Starter,Brooke Tan,15300.0,23,21,0.913,0.318,18.6,9,2,0,8,False,False,False,61,167
+ACC-50050,Meridian Therapeutics,Manufacturing,Starter,Chris Okoye,23100.0,23,11,0.478,-0.032,15.4,7,3,0,9,False,False,False,42,148
+ACC-50051,Bluefin Therapeutics,Retail,Starter,Alex Rivera,24800.0,35,34,0.971,0.341,29.7,10,3,0,8,True,False,False,64,158
+ACC-50052,Silverline Labs,Healthcare,Enterprise,Dana Whitfield,177500.0,170,140,0.824,0.056,22.5,8,5,0,7,False,False,False,50,131
+ACC-50053,Meridian Labs,Insurance,Starter,Alex Rivera,13600.0,18,16,0.889,0.486,21.6,8,2,0,9,False,False,False,71,162
+ACC-50054,Sierra Foods,Insurance,Starter,Chris Okoye,13100.0,15,5,0.333,0.137,17.0,4,7,1,8,True,False,False,19,87
+ACC-50055,Meridian Labs,Financial Services,Starter,Dana Whitfield,19700.0,26,26,1.0,0.363,14.8,9,4,1,8,False,False,False,5,115
+ACC-50056,Granite Foods,Insurance,Enterprise,Chris Okoye,106000.0,117,34,0.291,-0.047,4.7,4,5,0,6,False,False,True,6,6
+ACC-50057,Brightpath Networks,Healthcare,Growth,Dana Whitfield,48100.0,48,42,0.875,-0.017,19.8,6,2,0,8,False,False,False,21,113
+ACC-50058,Ironwood Benefits,Technology,Growth,Chris Okoye,83600.0,124,38,0.306,-0.315,6.3,4,7,0,6,False,False,False,36,149
+ACC-50059,Ironwood Diagnostics,Biotech,Starter,Alex Rivera,24100.0,28,19,0.679,0.189,24.1,8,1,0,8,False,False,False,42,84
+ACC-50060,Lakeshore Foods,Healthcare,Enterprise,Brooke Tan,127200.0,163,153,0.939,-0.004,30.2,8,5,0,10,False,True,False,47,53
+ACC-50061,Meridian Systems,Technology,Starter,Brooke Tan,14900.0,17,7,0.412,-0.008,10.1,4,4,1,6,False,False,False,30,34
+ACC-50062,Sierra Benefits,Technology,Starter,Dana Whitfield,24100.0,28,23,0.821,0.053,15.8,2,5,1,7,False,False,False,62,77
+ACC-50063,Pacific Labs,Manufacturing,Growth,Alex Rivera,72400.0,115,82,0.713,-0.161,10.1,5,9,1,7,False,False,False,19,106
+ACC-50064,Orchard Insurance,Healthcare,Growth,Brooke Tan,26100.0,28,11,0.393,-0.087,2.4,0,8,1,6,False,False,False,26,18
+ACC-50065,Copperleaf Group,Technology,Enterprise,Brooke Tan,261900.0,316,172,0.544,0.016,14.1,6,6,0,9,True,False,False,48,94
+ACC-50066,Brightpath Systems,Financial Services,Growth,Alex Rivera,42400.0,42,12,0.286,-0.179,10.1,3,3,1,5,False,False,False,55,43
+ACC-50067,Harbor Benefits,Financial Services,Enterprise,Chris Okoye,240600.0,281,140,0.498,-0.052,8.4,4,13,2,6,False,False,False,42,178
+ACC-50068,Redwood Networks,Insurance,Enterprise,Dana Whitfield,203600.0,283,139,0.491,-0.232,13.4,3,8,1,6,True,False,False,50,112
+ACC-50069,Cedar Group,Retail,Starter,Alex Rivera,16400.0,19,12,0.632,0.043,14.6,5,6,1,7,True,False,False,7,178
+ACC-50070,Copperleaf Networks,Biotech,Starter,Alex Rivera,21200.0,26,20,0.769,-0.004,15.7,5,4,0,7,True,False,False,59,114
+ACC-50071,Redwood Labs,Retail,Starter,Chris Okoye,24100.0,39,29,0.744,0.163,15.1,4,2,0,8,False,False,False,69,110
+ACC-50072,Silverline Analytics,Biotech,Enterprise,Alex Rivera,220400.0,214,135,0.631,-0.181,10.9,5,12,0,7,False,True,False,50,162
+ACC-50073,Copperleaf Therapeutics,Technology,Growth,Dana Whitfield,38700.0,38,25,0.658,0.275,16.7,8,1,0,8,True,False,False,28,170
+ACC-50074,Northwind Partners,Financial Services,Starter,Dana Whitfield,9200.0,13,11,0.846,0.363,20.0,7,0,0,6,True,False,False,57,114
+ACC-50075,Copperleaf Group,Insurance,Enterprise,Dana Whitfield,346700.0,322,156,0.484,-0.27,5.9,3,14,1,4,True,False,False,68,169
+ACC-50076,Meridian Labs,Insurance,Growth,Alex Rivera,31500.0,30,30,1.0,0.271,24.2,9,0,0,10,True,False,False,11,103
+ACC-50077,Northwind Partners,Technology,Starter,Alex Rivera,16100.0,18,8,0.444,0.114,23.1,6,5,1,8,False,False,False,64,134
+ACC-50078,Redwood Insurance,Biotech,Starter,Brooke Tan,17800.0,21,14,0.667,0.168,10.0,2,4,0,7,False,False,False,8,65
+ACC-50079,Pacific Insurance,Biotech,Growth,Chris Okoye,36500.0,53,29,0.547,0.071,19.8,6,4,0,6,True,False,True,11,91
+ACC-50080,Redwood Networks,Manufacturing,Enterprise,Brooke Tan,180900.0,260,170,0.654,-0.034,14.4,4,9,0,8,False,False,False,7,114
+ACC-50081,Summit Capital,Manufacturing,Enterprise,Chris Okoye,356400.0,462,286,0.619,0.336,20.2,8,9,1,8,True,True,False,30,49
+ACC-50082,Pacific Networks,Retail,Growth,Alex Rivera,86500.0,104,102,0.981,0.432,34.0,10,0,0,10,False,False,False,41,49
+ACC-50083,Granite Therapeutics,Manufacturing,Growth,Dana Whitfield,34800.0,36,25,0.694,-0.206,10.0,1,7,0,3,False,False,False,34,128
+ACC-50084,Pacific Health,Financial Services,Starter,Alex Rivera,23100.0,32,16,0.5,0.024,14.9,7,1,1,9,False,False,False,17,54
+ACC-50085,Granite Systems,Technology,Growth,Brooke Tan,39300.0,61,25,0.41,0.044,10.4,5,4,0,6,False,False,False,63,13
+ACC-50086,Lakeshore Group,Manufacturing,Starter,Dana Whitfield,21900.0,33,12,0.364,-0.329,0.0,2,4,0,8,False,False,True,37,20
+ACC-50087,Summit Logistics,Financial Services,Growth,Alex Rivera,65900.0,61,44,0.721,0.199,17.8,4,4,0,7,False,False,False,57,61
+ACC-50088,Redwood Logistics,Healthcare,Growth,Alex Rivera,52500.0,72,46,0.639,-0.142,16.5,5,6,1,7,False,False,False,12,38
+ACC-50089,Cedar Foods,Technology,Enterprise,Chris Okoye,311200.0,450,421,0.936,0.073,26.0,9,9,0,7,True,False,False,23,75
+ACC-50090,Brightpath Partners,Technology,Starter,Brooke Tan,16900.0,24,11,0.458,0.119,12.8,4,7,2,7,False,False,False,59,91
+ACC-50091,Ironwood Capital,Technology,Enterprise,Chris Okoye,372000.0,567,567,1.0,0.312,22.3,6,10,1,7,False,False,False,55,60
+ACC-50092,Orchard Networks,Technology,Starter,Brooke Tan,18000.0,20,7,0.35,-0.01,13.8,3,3,0,6,True,True,False,10,24
+ACC-50093,Brightpath Capital,Biotech,Starter,Dana Whitfield,8400.0,9,5,0.556,-0.152,6.3,3,6,1,7,False,False,False,58,164
+ACC-50094,Orchard Therapeutics,Retail,Starter,Chris Okoye,15100.0,14,8,0.571,-0.156,23.6,6,7,0,10,True,False,False,20,143
+ACC-50095,Brightpath Analytics,Financial Services,Starter,Brooke Tan,18300.0,27,14,0.519,0.011,8.8,3,2,0,5,False,False,True,20,167
+ACC-50096,Sierra Analytics,Biotech,Growth,Alex Rivera,82100.0,90,56,0.622,-0.097,13.0,5,7,0,6,True,False,False,62,71
+ACC-50097,Cedar Systems,Healthcare,Starter,Dana Whitfield,19300.0,30,21,0.7,0.079,16.2,5,2,1,5,True,False,False,30,97
+ACC-50098,Summit Logistics,Retail,Growth,Brooke Tan,38000.0,61,26,0.426,-0.11,18.3,3,2,0,6,False,False,False,28,91
+ACC-50099,Copperleaf Insurance,Manufacturing,Starter,Chris Okoye,8500.0,9,5,0.556,0.138,12.1,4,3,0,8,True,False,False,68,106
+ACC-50100,Silverline Partners,Technology,Starter,Dana Whitfield,21700.0,20,15,0.75,0.244,26.6,9,0,0,9,True,True,False,23,37
+ACC-50101,Granite Insurance,Biotech,Starter,Brooke Tan,12300.0,11,4,0.364,-0.037,7.8,6,5,0,5,False,False,False,43,51
+ACC-50102,Silverline Group,Manufacturing,Starter,Alex Rivera,17000.0,28,9,0.321,-0.185,3.7,3,7,1,7,False,False,False,54,109
+ACC-50103,Orchard Networks,Healthcare,Starter,Dana Whitfield,19700.0,32,26,0.812,0.18,15.0,6,3,0,10,True,False,False,63,77
+ACC-50104,Orchard Group,Healthcare,Growth,Chris Okoye,74100.0,111,34,0.306,-0.246,10.2,3,7,1,7,True,False,False,36,148
+ACC-50105,Summit Group,Insurance,Growth,Chris Okoye,51000.0,51,21,0.412,-0.039,2.4,0,12,1,4,False,False,False,21,55
+ACC-50106,Brightpath Therapeutics,Biotech,Enterprise,Dana Whitfield,388400.0,601,286,0.476,-0.338,10.4,4,12,2,5,True,True,False,52,49
+ACC-50107,Bluefin Insurance,Retail,Growth,Brooke Tan,31500.0,46,36,0.783,0.164,23.2,3,8,0,6,False,False,False,20,167
+ACC-50108,Ironwood Diagnostics,Biotech,Starter,Brooke Tan,17400.0,16,14,0.875,0.005,19.3,9,4,0,8,False,False,False,29,118
+ACC-50109,Bluefin Labs,Technology,Growth,Dana Whitfield,49000.0,75,36,0.48,-0.1,11.2,5,6,0,6,True,True,True,13,115
+ACC-50110,Sierra Foods,Manufacturing,Growth,Alex Rivera,26500.0,41,33,0.805,0.195,13.2,6,4,1,8,True,False,False,47,74
+ACC-50111,Bluefin Group,Technology,Growth,Chris Okoye,42000.0,39,19,0.487,-0.337,6.5,3,12,2,6,False,False,False,41,134
+ACC-50112,Orchard Systems,Insurance,Growth,Dana Whitfield,36100.0,39,23,0.59,0.268,14.3,6,1,0,9,True,False,False,18,74
+ACC-50113,Granite Diagnostics,Retail,Starter,Dana Whitfield,15700.0,20,17,0.85,0.015,9.8,6,5,0,9,True,False,False,71,131
+ACC-50114,Lakeshore Benefits,Technology,Enterprise,Dana Whitfield,163300.0,226,106,0.469,0.094,9.0,6,13,1,8,True,False,False,25,62
+ACC-50115,Northwind Insurance,Retail,Starter,Chris Okoye,19600.0,19,11,0.579,0.1,13.0,5,3,0,7,False,False,False,60,21
+ACC-50116,Granite Foods,Manufacturing,Starter,Dana Whitfield,25000.0,33,33,1.0,0.328,19.8,6,2,0,9,False,False,False,37,151
+ACC-50117,Brightpath Diagnostics,Healthcare,Enterprise,Dana Whitfield,313600.0,361,205,0.568,-0.022,13.1,7,6,0,6,True,False,False,30,5
+ACC-50118,Silverline Therapeutics,Financial Services,Starter,Alex Rivera,23900.0,23,15,0.652,-0.02,7.3,5,7,2,9,False,False,True,3,130
+ACC-50119,Harbor Logistics,Financial Services,Growth,Brooke Tan,58300.0,71,52,0.732,0.084,16.4,7,2,0,9,False,False,False,42,62
+ACC-50120,Lakeshore Benefits,Technology,Starter,Alex Rivera,8000.0,8,3,0.375,-0.143,8.6,5,5,2,4,False,False,False,56,137
+ACC-50121,Bluefin Diagnostics,Retail,Growth,Brooke Tan,61100.0,62,37,0.597,-0.165,11.7,5,4,0,5,False,False,False,40,22
+ACC-50122,Brightpath Logistics,Manufacturing,Starter,Alex Rivera,17400.0,20,15,0.75,0.242,23.4,7,3,0,8,False,False,False,14,87
+ACC-50123,Sierra Capital,Healthcare,Growth,Chris Okoye,72300.0,111,69,0.622,0.263,12.2,2,10,1,6,True,False,False,26,92
+ACC-50124,Sierra Capital,Retail,Enterprise,Chris Okoye,362100.0,602,333,0.553,-0.072,4.5,4,9,0,5,True,False,False,67,23
+ACC-50125,Granite Foods,Healthcare,Growth,Alex Rivera,33000.0,44,20,0.455,-0.323,0.0,1,1,0,5,False,False,False,40,155
+ACC-50126,Northwind Networks,Biotech,Starter,Alex Rivera,10600.0,14,10,0.714,0.012,13.0,5,4,0,9,False,False,True,35,174
+ACC-50127,Bluefin Networks,Financial Services,Growth,Alex Rivera,41500.0,67,35,0.522,-0.026,16.5,3,6,0,6,False,False,False,71,117
+ACC-50128,Summit Insurance,Manufacturing,Growth,Dana Whitfield,39700.0,47,17,0.362,-0.31,0.9,1,5,2,6,False,True,False,64,88
+ACC-50129,Sierra Diagnostics,Retail,Enterprise,Brooke Tan,284700.0,337,232,0.688,-0.08,7.7,6,12,2,9,False,False,False,25,140
+ACC-50130,Meridian Diagnostics,Healthcare,Starter,Alex Rivera,20000.0,21,9,0.429,-0.115,5.8,0,5,1,4,False,True,False,57,155
+ACC-50131,Pacific Logistics,Technology,Starter,Chris Okoye,22900.0,33,4,0.121,-0.428,0.0,2,6,1,3,False,False,False,7,142
+ACC-50132,Harbor Capital,Manufacturing,Growth,Alex Rivera,39400.0,56,32,0.571,0.289,11.1,8,7,0,9,True,False,False,35,151
+ACC-50133,Bluefin Therapeutics,Insurance,Growth,Dana Whitfield,63400.0,84,20,0.238,-0.515,4.0,2,12,1,3,False,False,False,17,115
+ACC-50134,Bluefin Logistics,Biotech,Enterprise,Dana Whitfield,233900.0,305,199,0.652,-0.068,11.6,4,14,1,7,False,True,False,30,144
+ACC-50135,Brightpath Logistics,Technology,Starter,Brooke Tan,15200.0,23,16,0.696,0.298,15.0,5,2,1,7,False,False,False,18,55
+ACC-50136,Redwood Systems,Technology,Growth,Chris Okoye,50100.0,45,10,0.222,-0.15,1.3,1,11,0,6,False,False,False,43,56
+ACC-50137,Summit Diagnostics,Technology,Growth,Alex Rivera,31200.0,34,8,0.235,-0.19,0.0,2,9,2,6,False,False,False,23,113
+ACC-50138,Cedar Labs,Financial Services,Starter,Alex Rivera,18100.0,18,10,0.556,-0.196,18.6,6,2,0,7,False,False,False,47,60
+ACC-50139,Ironwood Analytics,Biotech,Enterprise,Alex Rivera,311600.0,407,252,0.619,0.027,16.3,6,12,0,7,False,False,False,22,59
+ACC-50140,Orchard Benefits,Financial Services,Starter,Chris Okoye,11800.0,17,17,1.0,0.104,30.3,10,0,0,10,True,False,False,65,29
+ACC-50141,Copperleaf Logistics,Biotech,Starter,Chris Okoye,12600.0,13,11,0.846,-0.126,3.7,4,4,1,5,False,True,False,42,164
+ACC-50142,Pacific Analytics,Technology,Growth,Chris Okoye,71400.0,98,83,0.847,0.011,15.2,4,7,0,5,False,True,False,38,65
+ACC-50143,Meridian Health,Technology,Growth,Chris Okoye,81600.0,77,20,0.26,-0.263,6.6,1,3,1,5,False,True,False,67,56
+ACC-50144,Redwood Insurance,Manufacturing,Growth,Brooke Tan,30000.0,44,44,1.0,0.26,19.3,8,5,0,8,False,False,False,33,47
+ACC-50145,Meridian Therapeutics,Biotech,Starter,Brooke Tan,20900.0,27,18,0.667,0.066,24.5,6,1,0,10,True,False,False,46,118
+ACC-50146,Lakeshore Partners,Technology,Starter,Chris Okoye,8400.0,10,5,0.5,-0.03,6.9,4,4,0,8,True,False,False,15,23
+ACC-50147,Meridian Group,Manufacturing,Growth,Dana Whitfield,51500.0,76,45,0.592,-0.014,14.2,5,3,0,9,False,False,False,47,165
+ACC-50148,Meridian Benefits,Technology,Growth,Brooke Tan,85400.0,140,140,1.0,0.073,21.3,9,5,0,10,True,False,False,60,80
+ACC-50149,Pacific Insurance,Manufacturing,Growth,Alex Rivera,30200.0,29,16,0.552,-0.137,16.2,7,5,0,7,False,False,True,15,106
+ACC-50150,Brightpath Logistics,Manufacturing,Starter,Dana Whitfield,18100.0,17,17,1.0,0.162,23.5,10,1,0,8,True,False,False,24,7
+ACC-50151,Cedar Analytics,Biotech,Enterprise,Dana Whitfield,113600.0,184,146,0.793,0.371,21.7,7,3,0,10,True,True,False,51,35
+ACC-50152,Sierra Foods,Biotech,Enterprise,Alex Rivera,381600.0,421,242,0.575,-0.168,5.8,3,15,3,6,True,False,False,46,79
+ACC-50153,Silverline Networks,Manufacturing,Starter,Dana Whitfield,19900.0,22,10,0.455,-0.009,9.4,1,3,0,8,True,False,False,38,141
+ACC-50154,Sierra Group,Biotech,Enterprise,Alex Rivera,168400.0,175,85,0.486,-0.362,9.2,7,8,1,6,False,False,False,28,79
+ACC-50155,Silverline Labs,Technology,Growth,Dana Whitfield,41400.0,66,24,0.364,-0.057,9.2,4,2,0,5,True,False,True,59,134
+ACC-50156,Pacific Group,Financial Services,Growth,Dana Whitfield,45800.0,41,41,1.0,0.169,17.6,8,0,0,10,False,False,False,39,163
+ACC-50157,Bluefin Partners,Financial Services,Starter,Brooke Tan,19300.0,24,18,0.75,-0.094,13.2,6,4,1,7,True,False,False,34,163
+ACC-50158,Brightpath Logistics,Technology,Enterprise,Alex Rivera,362100.0,345,215,0.623,-0.052,12.9,3,15,2,7,False,False,False,50,116
+ACC-50159,Redwood Group,Technology,Starter,Dana Whitfield,14300.0,21,15,0.714,-0.172,8.8,4,6,1,5,False,False,False,47,110
+ACC-50160,Northwind Group,Retail,Enterprise,Alex Rivera,375000.0,498,246,0.494,-0.031,11.1,3,18,1,7,False,True,False,23,130
+ACC-50161,Cedar Foods,Insurance,Growth,Chris Okoye,85900.0,134,87,0.649,0.093,19.1,5,2,0,6,False,False,False,48,129
+ACC-50162,Northwind Logistics,Manufacturing,Growth,Brooke Tan,28300.0,36,21,0.583,0.083,14.6,5,6,3,8,False,False,False,14,132
+ACC-50163,Summit Diagnostics,Biotech,Growth,Chris Okoye,50800.0,63,3,0.048,-0.513,0.0,1,7,1,2,False,True,True,20,49
+ACC-50164,Granite Partners,Manufacturing,Enterprise,Dana Whitfield,189000.0,228,143,0.627,-0.014,12.9,7,6,0,8,True,False,False,17,123
+ACC-50165,Cedar Partners,Healthcare,Starter,Alex Rivera,23800.0,22,16,0.727,0.038,17.4,6,3,0,8,False,False,False,16,59
+ACC-50166,Redwood Systems,Insurance,Enterprise,Alex Rivera,386100.0,542,330,0.609,-0.086,15.0,9,6,0,10,True,False,False,54,134
+ACC-50167,Brightpath Therapeutics,Retail,Growth,Chris Okoye,85800.0,132,114,0.864,0.231,23.9,7,4,0,10,False,False,False,26,31
+ACC-50168,Redwood Systems,Technology,Growth,Brooke Tan,82800.0,86,62,0.721,0.103,19.0,6,1,0,7,True,False,False,44,19
+ACC-50169,Sierra Partners,Manufacturing,Growth,Alex Rivera,66500.0,104,99,0.952,0.211,21.9,8,1,0,10,False,False,False,5,29
+ACC-50170,Lakeshore Therapeutics,Healthcare,Growth,Alex Rivera,81800.0,114,40,0.351,-0.108,11.6,4,7,1,7,False,False,False,51,155
+ACC-50171,Orchard Therapeutics,Healthcare,Growth,Brooke Tan,66400.0,81,68,0.84,0.218,27.8,8,7,1,10,False,False,False,22,169
+ACC-50172,Cedar Labs,Biotech,Growth,Alex Rivera,71900.0,90,42,0.467,-0.171,5.4,3,5,0,5,True,False,False,55,55
+ACC-50173,Harbor Systems,Insurance,Starter,Chris Okoye,17400.0,17,7,0.412,-0.005,12.6,4,4,1,7,False,False,False,38,134
+ACC-50174,Sierra Diagnostics,Healthcare,Growth,Brooke Tan,88800.0,83,60,0.723,0.331,28.1,8,4,0,10,True,False,False,36,35
+ACC-50175,Redwood Logistics,Insurance,Enterprise,Brooke Tan,236800.0,222,219,0.986,-0.005,14.5,8,7,0,8,False,False,False,28,86
+ACC-50176,Pacific Analytics,Manufacturing,Starter,Dana Whitfield,12000.0,15,9,0.6,0.014,10.8,6,8,0,7,False,False,False,39,69
+ACC-50177,Harbor Analytics,Biotech,Starter,Alex Rivera,14100.0,13,9,0.692,0.252,20.4,5,1,0,9,False,False,False,63,12
+ACC-50178,Summit Analytics,Retail,Enterprise,Brooke Tan,274800.0,320,74,0.231,-0.335,0.9,2,17,7,5,True,True,True,16,6
+ACC-50179,Northwind Labs,Financial Services,Starter,Alex Rivera,22500.0,22,13,0.591,-0.023,11.0,4,6,0,7,False,False,False,20,10
+ACC-50180,Northwind Foods,Healthcare,Starter,Chris Okoye,20700.0,19,8,0.421,-0.336,10.3,1,5,3,8,True,False,False,48,176
+ACC-50181,Bluefin Benefits,Biotech,Growth,Brooke Tan,32100.0,30,11,0.367,-0.523,7.3,3,18,3,5,False,False,True,8,89
+ACC-50182,Brightpath Foods,Financial Services,Growth,Alex Rivera,51000.0,83,36,0.434,0.08,13.7,6,6,2,8,True,False,False,5,16
+ACC-50183,Pacific Logistics,Financial Services,Enterprise,Chris Okoye,261500.0,275,116,0.422,-0.321,8.0,3,11,3,5,False,False,False,21,80
+ACC-50184,Copperleaf Insurance,Manufacturing,Starter,Brooke Tan,18400.0,22,15,0.682,0.086,20.5,3,3,0,7,False,False,False,39,20
+ACC-50185,Pacific Systems,Healthcare,Enterprise,Chris Okoye,230300.0,257,255,0.992,0.411,15.5,8,5,0,8,True,False,False,29,167
+ACC-50186,Copperleaf Insurance,Technology,Growth,Alex Rivera,62200.0,71,55,0.775,0.046,19.9,4,4,0,7,True,False,False,62,135
+ACC-50187,Orchard Health,Insurance,Growth,Alex Rivera,53200.0,53,31,0.585,-0.184,16.8,5,12,4,4,False,False,False,22,96
+ACC-50188,Silverline Group,Financial Services,Starter,Dana Whitfield,9100.0,8,5,0.625,0.014,13.5,6,5,0,6,False,True,False,4,87
+ACC-50189,Bluefin Partners,Financial Services,Growth,Brooke Tan,85400.0,90,63,0.7,0.138,19.0,6,6,0,6,True,True,False,55,149
+ACC-50190,Granite Foods,Technology,Growth,Dana Whitfield,27100.0,36,13,0.361,-0.118,8.0,1,12,1,3,False,False,True,45,131
+ACC-50191,Meridian Systems,Technology,Starter,Alex Rivera,20300.0,33,16,0.485,-0.04,13.7,8,2,0,9,True,False,False,29,76
+ACC-50192,Sierra Systems,Technology,Growth,Alex Rivera,77400.0,118,68,0.576,0.137,10.6,5,5,0,8,False,False,False,23,176
+ACC-50193,Bluefin Foods,Manufacturing,Starter,Alex Rivera,9900.0,14,13,0.929,0.219,18.4,7,2,0,10,True,False,False,62,21
+ACC-50194,Silverline Diagnostics,Healthcare,Starter,Chris Okoye,13200.0,16,6,0.375,-0.161,14.3,8,5,0,9,True,False,False,55,50
+ACC-50195,Cedar Foods,Manufacturing,Growth,Alex Rivera,44900.0,63,50,0.794,-0.047,16.2,4,5,0,9,False,False,False,8,109
+ACC-50196,Northwind Therapeutics,Retail,Growth,Brooke Tan,43200.0,68,29,0.426,-0.131,0.8,1,7,1,5,False,False,False,18,141
+ACC-50197,Orchard Health,Healthcare,Starter,Dana Whitfield,19100.0,24,12,0.5,-0.031,19.2,5,7,0,4,False,True,False,63,75
+ACC-50198,Orchard Capital,Insurance,Growth,Brooke Tan,53000.0,48,43,0.896,-0.076,24.2,7,7,0,9,False,False,False,17,153
+ACC-50199,Sierra Partners,Retail,Starter,Alex Rivera,15500.0,14,8,0.571,0.094,12.5,4,2,0,7,False,True,False,58,57
+ACC-50200,Sierra Insurance,Healthcare,Enterprise,Dana Whitfield,146200.0,141,111,0.787,0.082,12.0,7,8,1,5,True,False,True,22,65
+ACC-50201,Orchard Foods,Financial Services,Growth,Dana Whitfield,72400.0,86,39,0.453,-0.133,1.1,2,6,1,3,False,False,False,48,24
+ACC-50202,Harbor Networks,Manufacturing,Enterprise,Dana Whitfield,164300.0,204,132,0.647,-0.115,9.1,3,8,0,8,True,True,False,21,41
+ACC-50203,Brightpath Therapeutics,Biotech,Starter,Alex Rivera,14900.0,20,9,0.45,0.047,14.8,5,6,0,9,True,False,False,25,50
+ACC-50204,Northwind Insurance,Insurance,Enterprise,Dana Whitfield,387000.0,472,111,0.235,-0.324,13.9,3,13,1,7,False,False,False,67,67
+ACC-50205,Cedar Logistics,Manufacturing,Enterprise,Chris Okoye,338100.0,450,208,0.462,0.119,15.5,5,4,0,10,True,True,False,48,120
+ACC-50206,Meridian Foods,Insurance,Growth,Brooke Tan,87900.0,89,53,0.596,0.126,17.5,3,10,2,8,True,False,False,3,49
+ACC-50207,Copperleaf Group,Insurance,Starter,Dana Whitfield,10200.0,12,7,0.583,0.16,20.2,6,7,0,9,False,False,False,4,136
+ACC-50208,Summit Diagnostics,Healthcare,Growth,Dana Whitfield,89000.0,120,90,0.75,-0.028,14.5,3,8,1,7,True,True,True,45,171
+ACC-50209,Summit Partners,Healthcare,Enterprise,Dana Whitfield,125500.0,158,66,0.418,-0.063,16.9,5,6,0,8,True,False,False,34,55
+ACC-50210,Northwind Analytics,Manufacturing,Starter,Brooke Tan,18400.0,28,14,0.5,0.11,10.4,1,10,0,6,False,True,False,64,110
+ACC-50211,Pacific Diagnostics,Biotech,Growth,Alex Rivera,34700.0,34,34,1.0,0.061,26.4,8,1,0,10,True,False,False,68,31
+ACC-50212,Copperleaf Diagnostics,Insurance,Growth,Dana Whitfield,36800.0,46,33,0.717,0.131,24.5,8,2,0,10,True,True,False,52,141
+ACC-50213,Harbor Capital,Biotech,Starter,Alex Rivera,17000.0,18,12,0.667,-0.067,6.8,6,4,1,7,False,False,False,60,90
+ACC-50214,Silverline Analytics,Biotech,Starter,Brooke Tan,11100.0,11,8,0.727,-0.262,8.2,5,8,1,5,False,True,False,53,92
+ACC-50215,Copperleaf Networks,Manufacturing,Growth,Alex Rivera,69000.0,74,66,0.892,0.244,26.6,10,1,0,10,True,False,False,50,85
+ACC-50216,Copperleaf Labs,Biotech,Starter,Alex Rivera,22300.0,31,26,0.839,0.03,23.4,7,5,1,10,False,False,False,11,144
+ACC-50217,Brightpath Foods,Insurance,Starter,Brooke Tan,23600.0,29,20,0.69,0.148,15.5,5,6,0,9,False,False,True,20,88
+ACC-50218,Meridian Health,Manufacturing,Growth,Brooke Tan,68300.0,90,49,0.544,0.109,8.7,4,5,1,5,False,False,False,35,29
+ACC-50219,Pacific Health,Financial Services,Starter,Chris Okoye,10800.0,10,4,0.4,0.137,11.1,3,8,3,7,True,False,False,34,93
+ACC-50220,Lakeshore Diagnostics,Insurance,Growth,Chris Okoye,74200.0,122,95,0.779,0.261,19.1,10,2,0,10,True,False,False,54,85
+ACC-50221,Harbor Systems,Manufacturing,Growth,Chris Okoye,53900.0,49,25,0.51,-0.175,13.0,6,5,1,7,True,False,False,57,113
+ACC-50222,Harbor Logistics,Financial Services,Starter,Chris Okoye,21400.0,19,14,0.737,-0.079,10.7,2,7,0,7,True,False,True,24,5
+ACC-50223,Meridian Benefits,Financial Services,Growth,Brooke Tan,70000.0,94,48,0.511,0.193,13.6,7,7,2,10,False,False,False,35,122
+ACC-50224,Cedar Labs,Healthcare,Growth,Chris Okoye,60500.0,68,33,0.485,0.157,10.0,5,6,0,8,False,False,False,40,134
+ACC-50225,Ironwood Capital,Healthcare,Starter,Dana Whitfield,13900.0,15,9,0.6,-0.076,17.1,5,2,0,9,False,False,False,60,62
+ACC-50226,Summit Logistics,Technology,Starter,Brooke Tan,16400.0,24,15,0.625,-0.051,11.5,5,1,0,7,False,False,False,23,9
+ACC-50227,Redwood Networks,Biotech,Starter,Brooke Tan,18000.0,27,15,0.556,-0.126,22.9,5,0,0,7,True,False,False,50,166
+ACC-50228,Lakeshore Logistics,Insurance,Growth,Chris Okoye,77700.0,89,68,0.764,0.066,16.4,5,7,0,9,False,False,False,26,178
+ACC-50229,Sierra Networks,Retail,Starter,Dana Whitfield,24600.0,26,14,0.538,0.02,6.4,2,7,0,4,False,False,False,55,108
+ACC-50230,Ironwood Insurance,Healthcare,Starter,Chris Okoye,16400.0,22,12,0.545,0.156,12.9,8,4,0,7,False,False,False,69,71
+ACC-50231,Brightpath Diagnostics,Manufacturing,Growth,Chris Okoye,74400.0,99,22,0.222,-0.183,16.8,4,10,3,7,False,False,False,54,176
+ACC-50232,Granite Analytics,Insurance,Growth,Chris Okoye,66100.0,82,53,0.646,0.032,14.5,8,4,0,10,False,False,False,3,92
+ACC-50233,Granite Foods,Manufacturing,Enterprise,Brooke Tan,94600.0,144,95,0.66,-0.026,18.3,5,7,0,8,True,False,False,69,33
+ACC-50234,Meridian Health,Technology,Starter,Dana Whitfield,16300.0,19,12,0.632,-0.178,11.4,5,4,0,6,False,True,False,38,9
+ACC-50235,Harbor Foods,Technology,Starter,Brooke Tan,18500.0,18,11,0.611,-0.16,8.6,4,5,0,7,False,False,False,35,117
+ACC-50236,Harbor Systems,Retail,Starter,Alex Rivera,24700.0,32,30,0.938,0.313,25.7,5,2,0,10,False,False,False,42,33
+ACC-50237,Meridian Analytics,Insurance,Starter,Dana Whitfield,13100.0,18,16,0.889,0.19,18.2,5,2,0,9,True,False,False,54,28
+ACC-50238,Redwood Labs,Manufacturing,Starter,Dana Whitfield,20700.0,34,22,0.647,0.024,19.6,2,3,0,6,True,False,False,18,42
+ACC-50239,Bluefin Analytics,Technology,Starter,Chris Okoye,16000.0,15,7,0.467,-0.142,6.5,3,6,0,4,True,False,False,7,109
+ACC-50240,Ironwood Partners,Retail,Enterprise,Dana Whitfield,116200.0,126,76,0.603,0.056,16.5,8,6,0,7,True,False,False,69,145
+ACC-50241,Cedar Diagnostics,Healthcare,Enterprise,Dana Whitfield,386800.0,612,300,0.49,-0.236,8.6,5,11,2,7,True,False,False,18,112
+ACC-50242,Meridian Partners,Technology,Growth,Alex Rivera,85500.0,83,47,0.566,0.014,11.6,6,4,1,10,False,False,False,3,52
+ACC-50243,Lakeshore Therapeutics,Manufacturing,Enterprise,Alex Rivera,103700.0,95,55,0.579,0.041,14.9,7,5,1,8,True,False,False,69,90
+ACC-50244,Summit Foods,Technology,Enterprise,Alex Rivera,123800.0,118,67,0.568,0.067,9.3,3,6,0,6,True,True,False,53,17
+ACC-50245,Cedar Systems,Retail,Starter,Chris Okoye,19400.0,27,14,0.519,-0.186,9.1,3,9,0,4,False,False,False,16,22
+ACC-50246,Ironwood Foods,Financial Services,Growth,Dana Whitfield,43800.0,43,20,0.465,0.153,9.2,2,6,0,6,False,False,False,15,171
+ACC-50247,Meridian Health,Technology,Growth,Alex Rivera,41400.0,38,10,0.263,-0.29,0.0,1,11,4,4,False,True,False,42,94
+ACC-50248,Harbor Benefits,Retail,Growth,Chris Okoye,78800.0,94,94,1.0,0.348,28.2,8,2,0,10,False,False,False,64,151
+ACC-50249,Silverline Benefits,Retail,Starter,Brooke Tan,10300.0,15,14,0.933,0.163,15.4,6,4,0,8,True,True,False,53,105

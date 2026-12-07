@@ -1,0 +1,10 @@
+{
+  "test_accounts": 450,
+  "baseline_churn_rate": 0.236,
+  "logistic_auc": 0.903,
+  "gradient_boosting_auc": 0.897,
+  "logistic_precision_top20": 0.744,
+  "gradient_boosting_precision_top20": 0.733,
+  "chosen_model": "Logistic regression",
+  "lift_top20": 3.16
+}
