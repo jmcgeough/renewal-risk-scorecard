@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+# Keep real customer data out of git
+data/*
+!data/historical_renewals.csv
+!data/upcoming_renewals.csv
