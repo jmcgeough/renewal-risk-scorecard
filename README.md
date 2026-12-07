@@ -137,3 +137,5 @@ Built by **Jake McGeough**, a GTM and sales operations professional with 9+ year
 [LinkedIn](https://linkedin.com/in/jacob-mcgeough) · [More projects](https://github.com/jmcgeough)
 
 *All accounts, companies and people in this repo are fictional.*
+
+© 2026 Jacob McGeough. All rights reserved.
